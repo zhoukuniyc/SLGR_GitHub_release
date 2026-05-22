@@ -1,0 +1,48 @@
+experiment_name: isic2018_convnext_tiny_ce
+output_root: outputs/runs
+
+dataset:
+  name: isic2018
+  split_csv: data/splits/isic2018_lesion_split_seed42.csv
+  image_dir: data/raw/2018/training_input
+  image_column: image_filename
+  id_column: image
+  filename_template: "{id}.jpg"
+  official_ground_truth_csv: data/raw/2018/ISIC2018_Task3_Test_GroundTruth/ISIC2018_Task3_Test_GroundTruth.csv
+  official_image_dir: data/raw/2018/ISIC2018_Task3_Test_Input
+  official_id_column: image
+  official_filename_template: "{id}.jpg"
+  image_size: 224
+  batch_size: 64
+  val_batch_size: 128
+  num_workers: 24
+  augment:
+    random_resized_crop_scale: [0.8, 1.0]
+    horizontal_flip_prob: 0.5
+    color_jitter: [0.2, 0.2, 0.2, 0.1]
+    random_erasing_prob: 0.25
+
+model:
+  name: convnext_tiny
+  pretrained: true
+
+loss:
+  name: ce
+  label_smoothing: 0.0
+  class_weighting: none
+
+optimizer:
+  lr: 1.0e-4
+  min_lr: 1.0e-6
+  weight_decay: 1.0e-4
+
+train:
+  seed: 42
+  epochs: 50
+  amp: true
+  deterministic: false
+  monitor_metric: primary_metric
+  early_stopping:
+    enabled: true
+    patience: 8
+    min_delta: 0.0

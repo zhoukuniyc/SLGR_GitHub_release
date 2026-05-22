@@ -1,0 +1,41 @@
+experiment_name: isic2019_efficientnet_v2_s_ce
+output_root: outputs/runs
+
+dataset:
+  name: isic2019
+  dataset_root: data/raw/2019
+  split_csv: data/splits/isic2019_lesion_split_seed42.csv
+  image_size: 224
+  batch_size: 128
+  val_batch_size: 256
+  num_workers: 24
+  augment:
+    random_resized_crop_scale: [0.8, 1.0]
+    horizontal_flip_prob: 0.5
+    color_jitter: [0.2, 0.2, 0.2, 0.1]
+    random_erasing_prob: 0.25
+
+model:
+  name: efficientnet_v2_s
+  pretrained: true
+
+loss:
+  name: ce
+  label_smoothing: 0.0
+  class_weighting: none
+
+optimizer:
+  lr: 1.0e-4
+  min_lr: 1.0e-6
+  weight_decay: 1.0e-4
+
+train:
+  seed: 42
+  epochs: 50
+  amp: true
+  deterministic: false
+  monitor_metric: primary_metric
+  early_stopping:
+    enabled: true
+    patience: 8
+    min_delta: 0.0
