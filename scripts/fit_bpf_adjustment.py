@@ -19,7 +19,7 @@ RANDOM8_SEEDS = (23, 89, 314, 512, 777, 2025, 4096, 6666)
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Fit leakage-safe BPF parameters on split predictions only.")
+    parser = argparse.ArgumentParser(description="Fit leakage-safe BPF parameters on validation-split predictions only.")
     parser.add_argument("--dataset", required=True, choices=["isic2018", "isic2019"])
     parser.add_argument("--backbone", required=True)
     parser.add_argument("--experiment-tag-base", default="slgr_random8_v1")
@@ -65,7 +65,7 @@ def main() -> None:
     output_path = Path(args.output_json)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-    print(f"Wrote split-fitted BPF parameters: {output_path}")
+    print(f"Wrote validation-fitted BPF parameters: {output_path}")
 
 
 def prediction_path(args: argparse.Namespace, method: str, seed: int, mode: str) -> Path:

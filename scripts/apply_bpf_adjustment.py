@@ -19,7 +19,7 @@ from src.utils.metrics import build_prediction_frame, compute_dataset_metrics, c
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Apply fixed split-fitted BPF parameters to split or official_test.")
+    parser = argparse.ArgumentParser(description="Apply fixed validation-fitted BPF parameters to split or official_test.")
     parser.add_argument("--params-json", required=True)
     parser.add_argument("--mode", choices=["split", "official_test"], required=True)
     parser.add_argument("--output-root", required=True)

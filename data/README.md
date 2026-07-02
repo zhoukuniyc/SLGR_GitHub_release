@@ -1,6 +1,7 @@
 # Data Layout
 
-This repository includes only split CSV files. Raw ISIC images and official challenge files are not redistributed.
+This repository includes only split CSV files. Raw ISIC images and official
+challenge files are not redistributed.
 
 Place the downloaded datasets as follows:
 
@@ -27,6 +28,12 @@ data/raw/2018/
 Included split files:
 
 - `splits/isic2019_lesion_split_seed42.csv`: fixed ISIC 2019 training/validation split.
-- `splits/isic2018_lesion_split_seed42.csv`: fixed ISIC 2018 helper split generated from the public training labels with a deterministic seed-42 stratified split.
+- `splits/isic2018_lesion_split_seed42.csv`: fixed ISIC 2018 Task
+  3/HAM10000 benchmark helper split generated from the public training labels
+  with a deterministic seed-42 stratified split.
 
-The official-test labels are used only for final metric computation, not for selecting graph parameters, BPF parameters, checkpoints, thresholds, or seeds.
+The official-test labels are used only for final metric computation, not for
+selecting graph parameters, optional BPF parameters, checkpoints, thresholds, or
+seeds.
+
+No exploratory extra-dataset files or outputs are included in this release.

@@ -1,1 +1,1 @@
-"""Structured Label-Graph Regularization for skin lesion classification."""
+"""Graph-structured label consistency learning for skin lesion classification."""

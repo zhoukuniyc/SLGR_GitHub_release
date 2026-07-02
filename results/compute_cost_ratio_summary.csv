@@ -1,0 +1,4 @@
+method,epoch_time_ratio_isic2019,epoch_time_ratio_isic2018,batch_train_time_ratio_isic2019,batch_train_time_ratio_isic2018,inference_time_ratio_isic2019,inference_time_ratio_isic2018,gpu_memory_train_ratio_isic2019,gpu_memory_train_ratio_isic2018,gpu_memory_inference_ratio_isic2019,gpu_memory_inference_ratio_isic2018
+Graph-Soft,1.007,1.014,1.318,1.176,1.228,1.078,1.000,1.000,0.947,1.000
+Graph-Logit,1.009,1.016,0.946,0.825,1.027,0.984,1.000,1.000,0.947,1.000
+SLGR,1.015,1.022,1.166,1.035,1.026,0.949,1.000,1.000,0.947,1.000

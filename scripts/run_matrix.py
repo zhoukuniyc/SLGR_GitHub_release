@@ -29,9 +29,9 @@ BPF_METHOD_TO_FINAL_METHOD = {
     "slgr_bpf": "slgr",
 }
 BPF_FINAL_LABELS = {
-    "graph_soft": "CE + Graph-Soft + split-fitted BPF",
-    "graph_logit": "CE + Graph-Logit + split-fitted BPF",
-    "slgr": "CE + SLGR + split-fitted BPF",
+    "graph_soft": "CE + Graph-Soft + validation-fitted BPF",
+    "graph_logit": "CE + Graph-Logit + validation-fitted BPF",
+    "slgr": "CE + SLGR + validation-fitted BPF",
 }
 
 
@@ -65,7 +65,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--label-smoothing", type=float, default=0.1)
     parser.add_argument("--focal-gamma", type=float, default=2.0)
     parser.add_argument("--bpf-iterations", type=int, default=6000)
-    parser.add_argument("--skip-final-bpf", action="store_true", help="Skip split-fitted BPF and final official summary.")
+    parser.add_argument("--skip-final-bpf", action="store_true", help="Skip validation-fitted BPF and final BPF official summary.")
     parser.add_argument("--continue-on-error", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     return parser.parse_args()
@@ -402,7 +402,7 @@ def run_final_bpf(
         backbone,
         "final_bpf",
         "all",
-        "Fit split-only BPF",
+        "Fit validation-split BPF",
         "fit_bpf:split",
         skip_if_exists=params_json,
     )
@@ -542,7 +542,7 @@ def method_tag(method: str) -> str:
 
 def write_final_item(args: argparse.Namespace, dataset: str, backbone: str, item_dir: Path, methods: list[str]) -> None:
     rows = []
-    for method in [method for method in methods if method not in GRAPH_METHODS]:
+    for method in methods:
         label = build_variant(args, dataset, method, None).label
         for seed in args.seeds:
             exp = experiment_id(args, dataset, backbone, method_tag(method), seed)
@@ -558,7 +558,7 @@ def write_final_item(args: argparse.Namespace, dataset: str, backbone: str, item
                     "display_label": label,
                     "seed": seed,
                     "eval": "official_test",
-                    "result_source": "raw_baseline",
+                    "result_source": "raw_no_bpf" if method in GRAPH_METHODS else "raw_baseline",
                     "balanced_accuracy": metrics.get("balanced_accuracy"),
                     "macro_f1": metrics.get("macro_f1"),
                     "status": "ok",
@@ -580,7 +580,7 @@ def write_final_item(args: argparse.Namespace, dataset: str, backbone: str, item
                     "display_label": BPF_FINAL_LABELS[final_method],
                     "seed": int(row["seed"]),
                     "eval": "official_test",
-                    "result_source": "split_fitted_bpf",
+                    "result_source": "validation_fitted_bpf",
                     "balanced_accuracy": row.get("balanced_accuracy"),
                     "macro_f1": row.get("macro_f1"),
                     "status": "ok",

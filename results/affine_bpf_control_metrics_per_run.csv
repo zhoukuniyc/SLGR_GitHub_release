@@ -1,0 +1,673 @@
+dataset,backbone,method,display_label,seed,mode,result_source,balanced_accuracy,macro_f1
+isic2019,efficientnet_v2_s,ce,CE,23,split,shared_affine_bpf,0.6484188289616697,0.5291762312040356
+isic2019,efficientnet_v2_s,ce,CE,23,official_test,shared_affine_bpf,0.5919196367950086,
+isic2019,efficientnet_v2_s,ce,CE,89,split,shared_affine_bpf,0.6126623250807461,0.5858641686987758
+isic2019,efficientnet_v2_s,ce,CE,89,official_test,shared_affine_bpf,0.5809530559544467,
+isic2019,efficientnet_v2_s,ce,CE,314,split,shared_affine_bpf,0.6493846358549226,0.5377553031592122
+isic2019,efficientnet_v2_s,ce,CE,314,official_test,shared_affine_bpf,0.5951300843858178,
+isic2019,efficientnet_v2_s,ce,CE,512,split,shared_affine_bpf,0.6443511060447222,0.5048110872500573
+isic2019,efficientnet_v2_s,ce,CE,512,official_test,shared_affine_bpf,0.6142912670488143,
+isic2019,efficientnet_v2_s,ce,CE,777,split,shared_affine_bpf,0.6308566287653052,0.5800555031229672
+isic2019,efficientnet_v2_s,ce,CE,777,official_test,shared_affine_bpf,0.5834619843736577,
+isic2019,efficientnet_v2_s,ce,CE,2025,split,shared_affine_bpf,0.6167664098226431,0.5380653719806112
+isic2019,efficientnet_v2_s,ce,CE,2025,official_test,shared_affine_bpf,0.5978581560810385,
+isic2019,efficientnet_v2_s,ce,CE,4096,split,shared_affine_bpf,0.6425325319045996,0.4980260518564114
+isic2019,efficientnet_v2_s,ce,CE,4096,official_test,shared_affine_bpf,0.5890967382559735,
+isic2019,efficientnet_v2_s,ce,CE,6666,split,shared_affine_bpf,0.6452544134035941,0.5230244011635442
+isic2019,efficientnet_v2_s,ce,CE,6666,official_test,shared_affine_bpf,0.587786695863382,
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,23,split,shared_affine_bpf,0.6549205715531987,0.5403552179339991
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,23,official_test,shared_affine_bpf,0.5880681619567496,
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,89,split,shared_affine_bpf,0.6037720480629593,0.5418677909737168
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,89,official_test,shared_affine_bpf,0.5681725815320411,
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,314,split,shared_affine_bpf,0.618882785081202,0.5363103719294394
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,314,official_test,shared_affine_bpf,0.5670785108341647,
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,512,split,shared_affine_bpf,0.6419445869031466,0.5805194947909772
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,512,official_test,shared_affine_bpf,0.5730498951127059,
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,777,split,shared_affine_bpf,0.6446949267223907,0.5657190308876188
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,777,official_test,shared_affine_bpf,0.5732287685121299,
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,2025,split,shared_affine_bpf,0.630507617903663,0.5371249806624474
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,2025,official_test,shared_affine_bpf,0.5901394387518376,
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,4096,split,shared_affine_bpf,0.6306141256659679,0.5755409484780909
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,4096,official_test,shared_affine_bpf,0.5789923025000315,
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,6666,split,shared_affine_bpf,0.6370216759567832,0.5311484692872854
+isic2019,efficientnet_v2_s,label_smoothing_ce,Uniform LS,6666,official_test,shared_affine_bpf,0.591927059301073,
+isic2019,efficientnet_v2_s,focal_ce,Focal,23,split,shared_affine_bpf,0.6351422735886573,0.5450606830123785
+isic2019,efficientnet_v2_s,focal_ce,Focal,23,official_test,shared_affine_bpf,0.6055591290249644,
+isic2019,efficientnet_v2_s,focal_ce,Focal,89,split,shared_affine_bpf,0.6213445765452585,0.5359151186875186
+isic2019,efficientnet_v2_s,focal_ce,Focal,89,official_test,shared_affine_bpf,0.5799222734485019,
+isic2019,efficientnet_v2_s,focal_ce,Focal,314,split,shared_affine_bpf,0.6400003192433836,0.5476366074214364
+isic2019,efficientnet_v2_s,focal_ce,Focal,314,official_test,shared_affine_bpf,0.5716259335438173,
+isic2019,efficientnet_v2_s,focal_ce,Focal,512,split,shared_affine_bpf,0.6427488659766092,0.5100762434235194
+isic2019,efficientnet_v2_s,focal_ce,Focal,512,official_test,shared_affine_bpf,0.6096561464139382,
+isic2019,efficientnet_v2_s,focal_ce,Focal,777,split,shared_affine_bpf,0.6371411599792092,0.5463514415789201
+isic2019,efficientnet_v2_s,focal_ce,Focal,777,official_test,shared_affine_bpf,0.5964561116421669,
+isic2019,efficientnet_v2_s,focal_ce,Focal,2025,split,shared_affine_bpf,0.641534684287282,0.5368852223937208
+isic2019,efficientnet_v2_s,focal_ce,Focal,2025,official_test,shared_affine_bpf,0.584141041704942,
+isic2019,efficientnet_v2_s,focal_ce,Focal,4096,split,shared_affine_bpf,0.6340610632100678,0.4803343022275513
+isic2019,efficientnet_v2_s,focal_ce,Focal,4096,official_test,shared_affine_bpf,0.5609791851740722,
+isic2019,efficientnet_v2_s,focal_ce,Focal,6666,split,shared_affine_bpf,0.6309586078022044,0.5388363692228983
+isic2019,efficientnet_v2_s,focal_ce,Focal,6666,official_test,shared_affine_bpf,0.5863475165534321,
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,23,split,shared_affine_bpf,0.6190143938573947,0.5683573210557699
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,23,official_test,shared_affine_bpf,0.5909417014511078,
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,89,split,shared_affine_bpf,0.6486558995515508,0.4953421892726046
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,89,official_test,shared_affine_bpf,0.6059880315491495,
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,314,split,shared_affine_bpf,0.6233635772179543,0.5619063881182855
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,314,official_test,shared_affine_bpf,0.5579122943832605,
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,512,split,shared_affine_bpf,0.6584202550439178,0.5322163219322322
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,512,official_test,shared_affine_bpf,0.6040484812123392,
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,777,split,shared_affine_bpf,0.6367232030810659,0.5052936595836984
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,777,official_test,shared_affine_bpf,0.5909919415340932,
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,2025,split,shared_affine_bpf,0.62612914724394,0.4992618080098134
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,2025,official_test,shared_affine_bpf,0.580762835737324,
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,4096,split,shared_affine_bpf,0.6321221711996434,0.4955283731490068
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,4096,official_test,shared_affine_bpf,0.5907419747282356,
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,6666,split,shared_affine_bpf,0.6193839824243799,0.5162718053248461
+isic2019,efficientnet_v2_s,class_balanced_ce,CB-CE,6666,official_test,shared_affine_bpf,0.599683637127542,
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,23,split,shared_affine_bpf,0.6164714171287504,0.5590722503298081
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,23,official_test,shared_affine_bpf,0.5644541313322985,
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,89,split,shared_affine_bpf,0.6185695725265801,0.4717844071100314
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,89,official_test,shared_affine_bpf,0.5890607274443829,
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,314,split,shared_affine_bpf,0.6265276151110489,0.4882586180239309
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,314,official_test,shared_affine_bpf,0.5830217901409436,
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,512,split,shared_affine_bpf,0.6312869919907804,0.4777135886164295
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,512,official_test,shared_affine_bpf,0.577923810437323,
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,777,split,shared_affine_bpf,0.6215309453601785,0.543699772465991
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,777,official_test,shared_affine_bpf,0.6171650165374374,
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,2025,split,shared_affine_bpf,0.6312465913096474,0.5006018226922941
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,2025,official_test,shared_affine_bpf,0.6002080154766114,
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,4096,split,shared_affine_bpf,0.6308100502634669,0.5427612541976281
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,4096,official_test,shared_affine_bpf,0.5786708332586057,
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,6666,split,shared_affine_bpf,0.6277117490616823,0.5745624781372078
+isic2019,efficientnet_v2_s,graph_soft,Graph-Soft,6666,official_test,shared_affine_bpf,0.5616619760861721,
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,23,split,shared_affine_bpf,0.6334453663491919,0.5166200193494691
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,23,official_test,shared_affine_bpf,0.6100008399998872,
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,89,split,shared_affine_bpf,0.6426886800133854,0.487126696871138
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,89,official_test,shared_affine_bpf,0.5951809688619576,
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,314,split,shared_affine_bpf,0.6307317425642562,0.5503332763614983
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,314,official_test,shared_affine_bpf,0.5894928786924909,
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,512,split,shared_affine_bpf,0.6337363094774136,0.5590612622055084
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,512,official_test,shared_affine_bpf,0.5746619989976411,
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,777,split,shared_affine_bpf,0.6413239061663849,0.5356640663974608
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,777,official_test,shared_affine_bpf,0.6047139159830395,
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,2025,split,shared_affine_bpf,0.626318939024119,0.5126027556994487
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,2025,official_test,shared_affine_bpf,0.579365628649347,
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,4096,split,shared_affine_bpf,0.6203425213873854,0.5227981248180447
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,4096,official_test,shared_affine_bpf,0.5924892901765781,
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,6666,split,shared_affine_bpf,0.6250739071863053,0.48627160580044
+isic2019,efficientnet_v2_s,graph_logit,Graph-Logit,6666,official_test,shared_affine_bpf,0.5911662686335586,
+isic2019,efficientnet_v2_s,slgr,SLGR,23,split,shared_affine_bpf,0.6377838681506118,0.5328975277536556
+isic2019,efficientnet_v2_s,slgr,SLGR,23,official_test,shared_affine_bpf,0.6103936589800903,
+isic2019,efficientnet_v2_s,slgr,SLGR,89,split,shared_affine_bpf,0.6353534267380809,0.4865813720180075
+isic2019,efficientnet_v2_s,slgr,SLGR,89,official_test,shared_affine_bpf,0.5825129576909821,
+isic2019,efficientnet_v2_s,slgr,SLGR,314,split,shared_affine_bpf,0.6248871710281932,0.5719843314281148
+isic2019,efficientnet_v2_s,slgr,SLGR,314,official_test,shared_affine_bpf,0.58232867950662,
+isic2019,efficientnet_v2_s,slgr,SLGR,512,split,shared_affine_bpf,0.6341897066231674,0.4836402076647706
+isic2019,efficientnet_v2_s,slgr,SLGR,512,official_test,shared_affine_bpf,0.567768654210389,
+isic2019,efficientnet_v2_s,slgr,SLGR,777,split,shared_affine_bpf,0.6347715414066948,0.4992753836350674
+isic2019,efficientnet_v2_s,slgr,SLGR,777,official_test,shared_affine_bpf,0.5901324295479982,
+isic2019,efficientnet_v2_s,slgr,SLGR,2025,split,shared_affine_bpf,0.6334626849227984,0.5214594187568171
+isic2019,efficientnet_v2_s,slgr,SLGR,2025,official_test,shared_affine_bpf,0.5677678287622193,
+isic2019,efficientnet_v2_s,slgr,SLGR,4096,split,shared_affine_bpf,0.6297761171286347,0.515872943016163
+isic2019,efficientnet_v2_s,slgr,SLGR,4096,official_test,shared_affine_bpf,0.5694540926504947,
+isic2019,efficientnet_v2_s,slgr,SLGR,6666,split,shared_affine_bpf,0.6236460227165959,0.5745038339670787
+isic2019,efficientnet_v2_s,slgr,SLGR,6666,official_test,shared_affine_bpf,0.5733857157552504,
+isic2019,convnext_tiny,ce,CE,23,split,shared_affine_bpf,0.661048957287308,0.5976542041281975
+isic2019,convnext_tiny,ce,CE,23,official_test,shared_affine_bpf,0.5925627575161465,
+isic2019,convnext_tiny,ce,CE,89,split,shared_affine_bpf,0.6655648815603749,0.565879126895875
+isic2019,convnext_tiny,ce,CE,89,official_test,shared_affine_bpf,0.6153977911363324,
+isic2019,convnext_tiny,ce,CE,314,split,shared_affine_bpf,0.6890522550007929,0.5453208757687298
+isic2019,convnext_tiny,ce,CE,314,official_test,shared_affine_bpf,0.6248043706847597,
+isic2019,convnext_tiny,ce,CE,512,split,shared_affine_bpf,0.6518428415339163,0.5344937836583282
+isic2019,convnext_tiny,ce,CE,512,official_test,shared_affine_bpf,0.6107991164715042,
+isic2019,convnext_tiny,ce,CE,777,split,shared_affine_bpf,0.6699639043461547,0.5575623950887975
+isic2019,convnext_tiny,ce,CE,777,official_test,shared_affine_bpf,0.6134458219220141,
+isic2019,convnext_tiny,ce,CE,2025,split,shared_affine_bpf,0.6594258902037009,0.5319974599697392
+isic2019,convnext_tiny,ce,CE,2025,official_test,shared_affine_bpf,0.6436906725907401,
+isic2019,convnext_tiny,ce,CE,4096,split,shared_affine_bpf,0.6724932018373051,0.5661486741335885
+isic2019,convnext_tiny,ce,CE,4096,official_test,shared_affine_bpf,0.609684096907049,
+isic2019,convnext_tiny,ce,CE,6666,split,shared_affine_bpf,0.6636526855243748,0.5450974143383864
+isic2019,convnext_tiny,ce,CE,6666,official_test,shared_affine_bpf,0.6181623828808767,
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,23,split,shared_affine_bpf,0.6738888187126286,0.5618982052173196
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,23,official_test,shared_affine_bpf,0.6002946729273126,
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,89,split,shared_affine_bpf,0.6618037025639516,0.5652670298735321
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,89,official_test,shared_affine_bpf,0.6066295758752228,
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,314,split,shared_affine_bpf,0.6824387833816188,0.5806670218962038
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,314,official_test,shared_affine_bpf,0.6246869639960435,
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,512,split,shared_affine_bpf,0.6561663550609841,0.5288127853622834
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,512,official_test,shared_affine_bpf,0.5915475202994631,
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,777,split,shared_affine_bpf,0.6514813367620735,0.5785824287542873
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,777,official_test,shared_affine_bpf,0.6062803033153609,
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,2025,split,shared_affine_bpf,0.6536438768047913,0.5340899688918718
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,2025,official_test,shared_affine_bpf,0.6390460509987923,
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,4096,split,shared_affine_bpf,0.6564342787631153,0.5546124629675429
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,4096,official_test,shared_affine_bpf,0.6037063331608636,
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,6666,split,shared_affine_bpf,0.6774203801355874,0.5463435446133926
+isic2019,convnext_tiny,label_smoothing_ce,Uniform LS,6666,official_test,shared_affine_bpf,0.58896085957585,
+isic2019,convnext_tiny,focal_ce,Focal,23,split,shared_affine_bpf,0.6593381494427659,0.5412023776549442
+isic2019,convnext_tiny,focal_ce,Focal,23,official_test,shared_affine_bpf,0.6339072323387565,
+isic2019,convnext_tiny,focal_ce,Focal,89,split,shared_affine_bpf,0.6721926673270939,0.5722582558373586
+isic2019,convnext_tiny,focal_ce,Focal,89,official_test,shared_affine_bpf,0.6205006181197955,
+isic2019,convnext_tiny,focal_ce,Focal,314,split,shared_affine_bpf,0.6775186424775042,0.5462692248483716
+isic2019,convnext_tiny,focal_ce,Focal,314,official_test,shared_affine_bpf,0.6188904893558957,
+isic2019,convnext_tiny,focal_ce,Focal,512,split,shared_affine_bpf,0.6519275528400339,0.5311766716652341
+isic2019,convnext_tiny,focal_ce,Focal,512,official_test,shared_affine_bpf,0.6147672384349286,
+isic2019,convnext_tiny,focal_ce,Focal,777,split,shared_affine_bpf,0.6699580907871299,0.5402946848896213
+isic2019,convnext_tiny,focal_ce,Focal,777,official_test,shared_affine_bpf,0.6498253707174597,
+isic2019,convnext_tiny,focal_ce,Focal,2025,split,shared_affine_bpf,0.6693831215968851,0.5481688199666914
+isic2019,convnext_tiny,focal_ce,Focal,2025,official_test,shared_affine_bpf,0.6325596222705753,
+isic2019,convnext_tiny,focal_ce,Focal,4096,split,shared_affine_bpf,0.6609169945701605,0.4896321420845295
+isic2019,convnext_tiny,focal_ce,Focal,4096,official_test,shared_affine_bpf,0.5950220005844503,
+isic2019,convnext_tiny,focal_ce,Focal,6666,split,shared_affine_bpf,0.6547812755453375,0.5609755560089051
+isic2019,convnext_tiny,focal_ce,Focal,6666,official_test,shared_affine_bpf,0.6240109186030272,
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,23,split,shared_affine_bpf,0.6669242319359072,0.5425050151522199
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,23,official_test,shared_affine_bpf,0.5887877427350683,
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,89,split,shared_affine_bpf,0.659390834880413,0.5121667212968337
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,89,official_test,shared_affine_bpf,0.5948132710004539,
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,314,split,shared_affine_bpf,0.6838148752118982,0.5946451113532781
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,314,official_test,shared_affine_bpf,0.6012059484715903,
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,512,split,shared_affine_bpf,0.6530903070162307,0.5339525604370509
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,512,official_test,shared_affine_bpf,0.6266763880622486,
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,777,split,shared_affine_bpf,0.6677760556312292,0.5450151794126948
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,777,official_test,shared_affine_bpf,0.6276081851864297,
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,2025,split,shared_affine_bpf,0.6634516680129577,0.5894758645788754
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,2025,official_test,shared_affine_bpf,0.597797132785503,
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,4096,split,shared_affine_bpf,0.6672868069898863,0.5508409581887418
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,4096,official_test,shared_affine_bpf,0.6128915025770628,
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,6666,split,shared_affine_bpf,0.6447979229679941,0.5054414108541505
+isic2019,convnext_tiny,class_balanced_ce,CB-CE,6666,official_test,shared_affine_bpf,0.6148433497755097,
+isic2019,convnext_tiny,graph_soft,Graph-Soft,23,split,shared_affine_bpf,0.6573928593963108,0.5201962336019083
+isic2019,convnext_tiny,graph_soft,Graph-Soft,23,official_test,shared_affine_bpf,0.6073656760805013,
+isic2019,convnext_tiny,graph_soft,Graph-Soft,89,split,shared_affine_bpf,0.6463637178419892,0.4884783861430686
+isic2019,convnext_tiny,graph_soft,Graph-Soft,89,official_test,shared_affine_bpf,0.5933475082107007,
+isic2019,convnext_tiny,graph_soft,Graph-Soft,314,split,shared_affine_bpf,0.6533361560022373,0.5883311631268795
+isic2019,convnext_tiny,graph_soft,Graph-Soft,314,official_test,shared_affine_bpf,0.5969766606973088,
+isic2019,convnext_tiny,graph_soft,Graph-Soft,512,split,shared_affine_bpf,0.6808193188051663,0.5713106770334716
+isic2019,convnext_tiny,graph_soft,Graph-Soft,512,official_test,shared_affine_bpf,0.6028743790812752,
+isic2019,convnext_tiny,graph_soft,Graph-Soft,777,split,shared_affine_bpf,0.6601359578694186,0.5705288868358177
+isic2019,convnext_tiny,graph_soft,Graph-Soft,777,official_test,shared_affine_bpf,0.6120281260322976,
+isic2019,convnext_tiny,graph_soft,Graph-Soft,2025,split,shared_affine_bpf,0.6514815658242309,0.5698478744685416
+isic2019,convnext_tiny,graph_soft,Graph-Soft,2025,official_test,shared_affine_bpf,0.5935575080324167,
+isic2019,convnext_tiny,graph_soft,Graph-Soft,4096,split,shared_affine_bpf,0.6655693548087278,0.5021494038389922
+isic2019,convnext_tiny,graph_soft,Graph-Soft,4096,official_test,shared_affine_bpf,0.6124337279062251,
+isic2019,convnext_tiny,graph_soft,Graph-Soft,6666,split,shared_affine_bpf,0.6567074793489875,0.5502012182609219
+isic2019,convnext_tiny,graph_soft,Graph-Soft,6666,official_test,shared_affine_bpf,0.5991169693870073,
+isic2019,convnext_tiny,graph_logit,Graph-Logit,23,split,shared_affine_bpf,0.652268815261508,0.6129988197457878
+isic2019,convnext_tiny,graph_logit,Graph-Logit,23,official_test,shared_affine_bpf,0.5812534251079723,
+isic2019,convnext_tiny,graph_logit,Graph-Logit,89,split,shared_affine_bpf,0.6552048432729827,0.5094171254464279
+isic2019,convnext_tiny,graph_logit,Graph-Logit,89,official_test,shared_affine_bpf,0.595951609682415,
+isic2019,convnext_tiny,graph_logit,Graph-Logit,314,split,shared_affine_bpf,0.6510996064525463,0.5616049439260504
+isic2019,convnext_tiny,graph_logit,Graph-Logit,314,official_test,shared_affine_bpf,0.590483897117643,
+isic2019,convnext_tiny,graph_logit,Graph-Logit,512,split,shared_affine_bpf,0.664576254112452,0.596401424608814
+isic2019,convnext_tiny,graph_logit,Graph-Logit,512,official_test,shared_affine_bpf,0.5903680058981549,
+isic2019,convnext_tiny,graph_logit,Graph-Logit,777,split,shared_affine_bpf,0.657535921447284,0.5788275438658262
+isic2019,convnext_tiny,graph_logit,Graph-Logit,777,official_test,shared_affine_bpf,0.6172636725684864,
+isic2019,convnext_tiny,graph_logit,Graph-Logit,2025,split,shared_affine_bpf,0.6447119892625774,0.5812427712724992
+isic2019,convnext_tiny,graph_logit,Graph-Logit,2025,official_test,shared_affine_bpf,0.5983384010913371,
+isic2019,convnext_tiny,graph_logit,Graph-Logit,4096,split,shared_affine_bpf,0.6595519300145487,0.5177888274374256
+isic2019,convnext_tiny,graph_logit,Graph-Logit,4096,official_test,shared_affine_bpf,0.617689261020915,
+isic2019,convnext_tiny,graph_logit,Graph-Logit,6666,split,shared_affine_bpf,0.6582934352245495,0.5516269986526721
+isic2019,convnext_tiny,graph_logit,Graph-Logit,6666,official_test,shared_affine_bpf,0.5978227795715501,
+isic2019,convnext_tiny,slgr,SLGR,23,split,shared_affine_bpf,0.6626230399767973,0.5141175297548163
+isic2019,convnext_tiny,slgr,SLGR,23,official_test,shared_affine_bpf,0.6237043132752836,
+isic2019,convnext_tiny,slgr,SLGR,89,split,shared_affine_bpf,0.645933577965303,0.4774177966727486
+isic2019,convnext_tiny,slgr,SLGR,89,official_test,shared_affine_bpf,0.5919394341356761,
+isic2019,convnext_tiny,slgr,SLGR,314,split,shared_affine_bpf,0.6557824065823552,0.5399120576725797
+isic2019,convnext_tiny,slgr,SLGR,314,official_test,shared_affine_bpf,0.6220571163025412,
+isic2019,convnext_tiny,slgr,SLGR,512,split,shared_affine_bpf,0.6856169032730441,0.5702450442235096
+isic2019,convnext_tiny,slgr,SLGR,512,official_test,shared_affine_bpf,0.6146870203797979,
+isic2019,convnext_tiny,slgr,SLGR,777,split,shared_affine_bpf,0.6662018727606573,0.564962405684423
+isic2019,convnext_tiny,slgr,SLGR,777,official_test,shared_affine_bpf,0.6257119858072429,
+isic2019,convnext_tiny,slgr,SLGR,2025,split,shared_affine_bpf,0.6516585355256899,0.5601437442281978
+isic2019,convnext_tiny,slgr,SLGR,2025,official_test,shared_affine_bpf,0.6113967088818891,
+isic2019,convnext_tiny,slgr,SLGR,4096,split,shared_affine_bpf,0.6565962763651663,0.4873020545704878
+isic2019,convnext_tiny,slgr,SLGR,4096,official_test,shared_affine_bpf,0.609435833529245,
+isic2019,convnext_tiny,slgr,SLGR,6666,split,shared_affine_bpf,0.6634878103426465,0.5315707790243319
+isic2019,convnext_tiny,slgr,SLGR,6666,official_test,shared_affine_bpf,0.6212928856820307,
+isic2019,resnet50,ce,CE,23,split,shared_affine_bpf,0.6040846080364362,0.5372259720107633
+isic2019,resnet50,ce,CE,23,official_test,shared_affine_bpf,0.5472699676227215,
+isic2019,resnet50,ce,CE,89,split,shared_affine_bpf,0.6074677911402577,0.5310961786292465
+isic2019,resnet50,ce,CE,89,official_test,shared_affine_bpf,0.5331979352408174,
+isic2019,resnet50,ce,CE,314,split,shared_affine_bpf,0.6072718898197543,0.4766233165608391
+isic2019,resnet50,ce,CE,314,official_test,shared_affine_bpf,0.5574662698156522,
+isic2019,resnet50,ce,CE,512,split,shared_affine_bpf,0.6263534793449854,0.4867590714808423
+isic2019,resnet50,ce,CE,512,official_test,shared_affine_bpf,0.5571825111304369,
+isic2019,resnet50,ce,CE,777,split,shared_affine_bpf,0.6117378957306139,0.5552030092760476
+isic2019,resnet50,ce,CE,777,official_test,shared_affine_bpf,0.5413232978735094,
+isic2019,resnet50,ce,CE,2025,split,shared_affine_bpf,0.6117971964117233,0.5314508424528968
+isic2019,resnet50,ce,CE,2025,official_test,shared_affine_bpf,0.5503947758979955,
+isic2019,resnet50,ce,CE,4096,split,shared_affine_bpf,0.5822030334482409,0.4720731395034791
+isic2019,resnet50,ce,CE,4096,official_test,shared_affine_bpf,0.5292887414221802,
+isic2019,resnet50,ce,CE,6666,split,shared_affine_bpf,0.6047269741763055,0.5491166600369787
+isic2019,resnet50,ce,CE,6666,official_test,shared_affine_bpf,0.5517681662861768,
+isic2019,resnet50,label_smoothing_ce,Uniform LS,23,split,shared_affine_bpf,0.5998392944939468,0.5326086190826931
+isic2019,resnet50,label_smoothing_ce,Uniform LS,23,official_test,shared_affine_bpf,0.5380298919959319,
+isic2019,resnet50,label_smoothing_ce,Uniform LS,89,split,shared_affine_bpf,0.6061650190559493,0.4988057897833676
+isic2019,resnet50,label_smoothing_ce,Uniform LS,89,official_test,shared_affine_bpf,0.5540299672097946,
+isic2019,resnet50,label_smoothing_ce,Uniform LS,314,split,shared_affine_bpf,0.611613990153822,0.5227935917803539
+isic2019,resnet50,label_smoothing_ce,Uniform LS,314,official_test,shared_affine_bpf,0.5801354026825701,
+isic2019,resnet50,label_smoothing_ce,Uniform LS,512,split,shared_affine_bpf,0.6087602879374062,0.5355079529078615
+isic2019,resnet50,label_smoothing_ce,Uniform LS,512,official_test,shared_affine_bpf,0.5255291857234979,
+isic2019,resnet50,label_smoothing_ce,Uniform LS,777,split,shared_affine_bpf,0.6001127694543068,0.5250262210730596
+isic2019,resnet50,label_smoothing_ce,Uniform LS,777,official_test,shared_affine_bpf,0.5648929064198999,
+isic2019,resnet50,label_smoothing_ce,Uniform LS,2025,split,shared_affine_bpf,0.5954997342891797,0.517927972408884
+isic2019,resnet50,label_smoothing_ce,Uniform LS,2025,official_test,shared_affine_bpf,0.559336375168425,
+isic2019,resnet50,label_smoothing_ce,Uniform LS,4096,split,shared_affine_bpf,0.5985817139686014,0.5207195850341397
+isic2019,resnet50,label_smoothing_ce,Uniform LS,4096,official_test,shared_affine_bpf,0.5467187791210213,
+isic2019,resnet50,label_smoothing_ce,Uniform LS,6666,split,shared_affine_bpf,0.6040510929016066,0.5495154957240689
+isic2019,resnet50,label_smoothing_ce,Uniform LS,6666,official_test,shared_affine_bpf,0.5479577580512616,
+isic2019,resnet50,focal_ce,Focal,23,split,shared_affine_bpf,0.6033354571311866,0.479549863066064
+isic2019,resnet50,focal_ce,Focal,23,official_test,shared_affine_bpf,0.5635744906389628,
+isic2019,resnet50,focal_ce,Focal,89,split,shared_affine_bpf,0.6163471102743074,0.5173478376709146
+isic2019,resnet50,focal_ce,Focal,89,official_test,shared_affine_bpf,0.5405473849706863,
+isic2019,resnet50,focal_ce,Focal,314,split,shared_affine_bpf,0.6110759100536002,0.526929753126895
+isic2019,resnet50,focal_ce,Focal,314,official_test,shared_affine_bpf,0.5719937049332114,
+isic2019,resnet50,focal_ce,Focal,512,split,shared_affine_bpf,0.586787756529785,0.4908810674881523
+isic2019,resnet50,focal_ce,Focal,512,official_test,shared_affine_bpf,0.5556929914898938,
+isic2019,resnet50,focal_ce,Focal,777,split,shared_affine_bpf,0.6008222294892354,0.5135011934742382
+isic2019,resnet50,focal_ce,Focal,777,official_test,shared_affine_bpf,0.5633725110555328,
+isic2019,resnet50,focal_ce,Focal,2025,split,shared_affine_bpf,0.5887876484110086,0.4742274447503851
+isic2019,resnet50,focal_ce,Focal,2025,official_test,shared_affine_bpf,0.566226164646142,
+isic2019,resnet50,focal_ce,Focal,4096,split,shared_affine_bpf,0.6179017212931759,0.482500182533054
+isic2019,resnet50,focal_ce,Focal,4096,official_test,shared_affine_bpf,0.5433692856413582,
+isic2019,resnet50,focal_ce,Focal,6666,split,shared_affine_bpf,0.6123926343635095,0.4911606873914076
+isic2019,resnet50,focal_ce,Focal,6666,official_test,shared_affine_bpf,0.5485876735014283,
+isic2019,resnet50,class_balanced_ce,CB-CE,23,split,shared_affine_bpf,0.6107578733599499,0.5442354165791745
+isic2019,resnet50,class_balanced_ce,CB-CE,23,official_test,shared_affine_bpf,0.5647425504148886,
+isic2019,resnet50,class_balanced_ce,CB-CE,89,split,shared_affine_bpf,0.5895639328214463,0.5038686736826568
+isic2019,resnet50,class_balanced_ce,CB-CE,89,official_test,shared_affine_bpf,0.537865953072703,
+isic2019,resnet50,class_balanced_ce,CB-CE,314,split,shared_affine_bpf,0.6087405666465953,0.4966157404414594
+isic2019,resnet50,class_balanced_ce,CB-CE,314,official_test,shared_affine_bpf,0.5755604033634115,
+isic2019,resnet50,class_balanced_ce,CB-CE,512,split,shared_affine_bpf,0.6130351343744784,0.4900529618049205
+isic2019,resnet50,class_balanced_ce,CB-CE,512,official_test,shared_affine_bpf,0.5535876413192905,
+isic2019,resnet50,class_balanced_ce,CB-CE,777,split,shared_affine_bpf,0.601596973381505,0.5684621252399054
+isic2019,resnet50,class_balanced_ce,CB-CE,777,official_test,shared_affine_bpf,0.5396274057570407,
+isic2019,resnet50,class_balanced_ce,CB-CE,2025,split,shared_affine_bpf,0.6087170233220452,0.5588236050498325
+isic2019,resnet50,class_balanced_ce,CB-CE,2025,official_test,shared_affine_bpf,0.565479115011341,
+isic2019,resnet50,class_balanced_ce,CB-CE,4096,split,shared_affine_bpf,0.6010263864649426,0.5456651300743297
+isic2019,resnet50,class_balanced_ce,CB-CE,4096,official_test,shared_affine_bpf,0.5502928655009832,
+isic2019,resnet50,class_balanced_ce,CB-CE,6666,split,shared_affine_bpf,0.6108033284519532,0.479807364686975
+isic2019,resnet50,class_balanced_ce,CB-CE,6666,official_test,shared_affine_bpf,0.578800139736642,
+isic2019,resnet50,graph_soft,Graph-Soft,23,split,shared_affine_bpf,0.5918867692987175,0.4844255822702656
+isic2019,resnet50,graph_soft,Graph-Soft,23,official_test,shared_affine_bpf,0.5859364524670009,
+isic2019,resnet50,graph_soft,Graph-Soft,89,split,shared_affine_bpf,0.5991668028321457,0.5071984686653767
+isic2019,resnet50,graph_soft,Graph-Soft,89,official_test,shared_affine_bpf,0.5511311366771368,
+isic2019,resnet50,graph_soft,Graph-Soft,314,split,shared_affine_bpf,0.6332773238450828,0.5281023327919636
+isic2019,resnet50,graph_soft,Graph-Soft,314,official_test,shared_affine_bpf,0.5453673318689186,
+isic2019,resnet50,graph_soft,Graph-Soft,512,split,shared_affine_bpf,0.5936969845738613,0.4691665792371483
+isic2019,resnet50,graph_soft,Graph-Soft,512,official_test,shared_affine_bpf,0.5660256815951142,
+isic2019,resnet50,graph_soft,Graph-Soft,777,split,shared_affine_bpf,0.5897778451161229,0.4609731068667715
+isic2019,resnet50,graph_soft,Graph-Soft,777,official_test,shared_affine_bpf,0.5331404889031547,
+isic2019,resnet50,graph_soft,Graph-Soft,2025,split,shared_affine_bpf,0.6343136509870329,0.5336904468584334
+isic2019,resnet50,graph_soft,Graph-Soft,2025,official_test,shared_affine_bpf,0.5709284572042891,
+isic2019,resnet50,graph_soft,Graph-Soft,4096,split,shared_affine_bpf,0.6069448939609379,0.5080266964742048
+isic2019,resnet50,graph_soft,Graph-Soft,4096,official_test,shared_affine_bpf,0.5748217429760211,
+isic2019,resnet50,graph_soft,Graph-Soft,6666,split,shared_affine_bpf,0.6059494952716912,0.4471767403527616
+isic2019,resnet50,graph_soft,Graph-Soft,6666,official_test,shared_affine_bpf,0.5792981306651824,
+isic2019,resnet50,graph_logit,Graph-Logit,23,split,shared_affine_bpf,0.6217285557588001,0.506672301967119
+isic2019,resnet50,graph_logit,Graph-Logit,23,official_test,shared_affine_bpf,0.5574313016710561,
+isic2019,resnet50,graph_logit,Graph-Logit,89,split,shared_affine_bpf,0.5822197273469147,0.472800480313812
+isic2019,resnet50,graph_logit,Graph-Logit,89,official_test,shared_affine_bpf,0.5343183186955933,
+isic2019,resnet50,graph_logit,Graph-Logit,314,split,shared_affine_bpf,0.5922030143482963,0.4475954648938802
+isic2019,resnet50,graph_logit,Graph-Logit,314,official_test,shared_affine_bpf,0.5542155467090001,
+isic2019,resnet50,graph_logit,Graph-Logit,512,split,shared_affine_bpf,0.611688765566632,0.4929655070833409
+isic2019,resnet50,graph_logit,Graph-Logit,512,official_test,shared_affine_bpf,0.5262120611472304,
+isic2019,resnet50,graph_logit,Graph-Logit,777,split,shared_affine_bpf,0.6148892120543491,0.5429722709515585
+isic2019,resnet50,graph_logit,Graph-Logit,777,official_test,shared_affine_bpf,0.5553306380098134,
+isic2019,resnet50,graph_logit,Graph-Logit,2025,split,shared_affine_bpf,0.6009392178099783,0.5255682759874923
+isic2019,resnet50,graph_logit,Graph-Logit,2025,official_test,shared_affine_bpf,0.5609906436438815,
+isic2019,resnet50,graph_logit,Graph-Logit,4096,split,shared_affine_bpf,0.6145837430412973,0.4925306722209059
+isic2019,resnet50,graph_logit,Graph-Logit,4096,official_test,shared_affine_bpf,0.5793737234486392,
+isic2019,resnet50,graph_logit,Graph-Logit,6666,split,shared_affine_bpf,0.6006752187612868,0.4466705576539082
+isic2019,resnet50,graph_logit,Graph-Logit,6666,official_test,shared_affine_bpf,0.5684673661875951,
+isic2019,resnet50,slgr,SLGR,23,split,shared_affine_bpf,0.6134215949593703,0.529967687356791
+isic2019,resnet50,slgr,SLGR,23,official_test,shared_affine_bpf,0.5389056942878314,
+isic2019,resnet50,slgr,SLGR,89,split,shared_affine_bpf,0.603663093722923,0.4611895204611522
+isic2019,resnet50,slgr,SLGR,89,official_test,shared_affine_bpf,0.5614289960234773,
+isic2019,resnet50,slgr,SLGR,314,split,shared_affine_bpf,0.607418214435519,0.5821199423481318
+isic2019,resnet50,slgr,SLGR,314,official_test,shared_affine_bpf,0.5207823140290057,
+isic2019,resnet50,slgr,SLGR,512,split,shared_affine_bpf,0.5971414810745864,0.5542183010345989
+isic2019,resnet50,slgr,SLGR,512,official_test,shared_affine_bpf,0.5276404957307013,
+isic2019,resnet50,slgr,SLGR,777,split,shared_affine_bpf,0.6092892259138649,0.5503448707974176
+isic2019,resnet50,slgr,SLGR,777,official_test,shared_affine_bpf,0.5163600312683422,
+isic2019,resnet50,slgr,SLGR,2025,split,shared_affine_bpf,0.6192215808205815,0.5444235934821724
+isic2019,resnet50,slgr,SLGR,2025,official_test,shared_affine_bpf,0.5310502713795313,
+isic2019,resnet50,slgr,SLGR,4096,split,shared_affine_bpf,0.5979672619846491,0.4968539223459981
+isic2019,resnet50,slgr,SLGR,4096,official_test,shared_affine_bpf,0.5503209709158408,
+isic2019,resnet50,slgr,SLGR,6666,split,shared_affine_bpf,0.5933307582465726,0.4666827196477553
+isic2019,resnet50,slgr,SLGR,6666,official_test,shared_affine_bpf,0.5419483485039955,
+isic2018,efficientnet_v2_s,ce,CE,23,split,shared_affine_bpf,0.8497356592304328,0.7342627234825179
+isic2018,efficientnet_v2_s,ce,CE,23,official_test,shared_affine_bpf,0.720113749158986,0.691265700441058
+isic2018,efficientnet_v2_s,ce,CE,89,split,shared_affine_bpf,0.834255697844548,0.7165399493130585
+isic2018,efficientnet_v2_s,ce,CE,89,official_test,shared_affine_bpf,0.7327372500050534,0.6855586476602643
+isic2018,efficientnet_v2_s,ce,CE,314,split,shared_affine_bpf,0.8530287946664253,0.7424901187287158
+isic2018,efficientnet_v2_s,ce,CE,314,official_test,shared_affine_bpf,0.7389564328605657,0.7164825671124155
+isic2018,efficientnet_v2_s,ce,CE,512,split,shared_affine_bpf,0.8324215273692627,0.7362082459843551
+isic2018,efficientnet_v2_s,ce,CE,512,official_test,shared_affine_bpf,0.7219896759079859,0.6988736309592172
+isic2018,efficientnet_v2_s,ce,CE,777,split,shared_affine_bpf,0.8613063185362837,0.7481690548559851
+isic2018,efficientnet_v2_s,ce,CE,777,official_test,shared_affine_bpf,0.7174682502943447,0.6906974858433479
+isic2018,efficientnet_v2_s,ce,CE,2025,split,shared_affine_bpf,0.8704820730953136,0.7660120357793171
+isic2018,efficientnet_v2_s,ce,CE,2025,official_test,shared_affine_bpf,0.7002923700880647,0.6954606398691732
+isic2018,efficientnet_v2_s,ce,CE,4096,split,shared_affine_bpf,0.8951419370408917,0.7872167660859258
+isic2018,efficientnet_v2_s,ce,CE,4096,official_test,shared_affine_bpf,0.7099324518482889,0.6556012225708736
+isic2018,efficientnet_v2_s,ce,CE,6666,split,shared_affine_bpf,0.8877845151364314,0.8007879013674435
+isic2018,efficientnet_v2_s,ce,CE,6666,official_test,shared_affine_bpf,0.7040643314168044,0.6914440301644963
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,23,split,shared_affine_bpf,0.8740263511169435,0.8524325303892049
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,23,official_test,shared_affine_bpf,0.7169189887459113,0.7192908750843267
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,89,split,shared_affine_bpf,0.8740301220266378,0.8081878746330574
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,89,official_test,shared_affine_bpf,0.7358056372903167,0.730867050864274
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,314,split,shared_affine_bpf,0.8340912861818784,0.7720651340892656
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,314,official_test,shared_affine_bpf,0.7136750192916219,0.7111065408112758
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,512,split,shared_affine_bpf,0.8507270313890523,0.7902665976487414
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,512,official_test,shared_affine_bpf,0.7087800714427213,0.7178661722778558
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,777,split,shared_affine_bpf,0.8731741255260419,0.848852792694435
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,777,official_test,shared_affine_bpf,0.7347928023024466,0.7120484171009744
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,2025,split,shared_affine_bpf,0.8935223313272094,0.8731641305170718
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,2025,official_test,shared_affine_bpf,0.7159463917420482,0.7042967556337246
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,4096,split,shared_affine_bpf,0.8689514608504155,0.8383700070896092
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,4096,official_test,shared_affine_bpf,0.691842767107166,0.6668404192693156
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,6666,split,shared_affine_bpf,0.8561518620752071,0.7983427061184747
+isic2018,efficientnet_v2_s,label_smoothing_ce,Uniform LS,6666,official_test,shared_affine_bpf,0.7123674477739043,0.7170904442800791
+isic2018,efficientnet_v2_s,focal_ce,Focal,23,split,shared_affine_bpf,0.8561175467969893,0.7454029646793215
+isic2018,efficientnet_v2_s,focal_ce,Focal,23,official_test,shared_affine_bpf,0.7566907254373332,0.6829402161478348
+isic2018,efficientnet_v2_s,focal_ce,Focal,89,split,shared_affine_bpf,0.8727548003680408,0.7115958146148241
+isic2018,efficientnet_v2_s,focal_ce,Focal,89,official_test,shared_affine_bpf,0.7438828399887617,0.6322712570040743
+isic2018,efficientnet_v2_s,focal_ce,Focal,314,split,shared_affine_bpf,0.8794127185242168,0.7952164935110508
+isic2018,efficientnet_v2_s,focal_ce,Focal,314,official_test,shared_affine_bpf,0.7223386312223976,0.6890226983980502
+isic2018,efficientnet_v2_s,focal_ce,Focal,512,split,shared_affine_bpf,0.8519774650436671,0.7439515588631164
+isic2018,efficientnet_v2_s,focal_ce,Focal,512,official_test,shared_affine_bpf,0.7399496097843944,0.6965007618774202
+isic2018,efficientnet_v2_s,focal_ce,Focal,777,split,shared_affine_bpf,0.8646458361615156,0.78566394415296
+isic2018,efficientnet_v2_s,focal_ce,Focal,777,official_test,shared_affine_bpf,0.7269335524529413,0.6862034790073588
+isic2018,efficientnet_v2_s,focal_ce,Focal,2025,split,shared_affine_bpf,0.8806631521788316,0.7672158284459935
+isic2018,efficientnet_v2_s,focal_ce,Focal,2025,official_test,shared_affine_bpf,0.732174511907458,0.699623495192205
+isic2018,efficientnet_v2_s,focal_ce,Focal,4096,split,shared_affine_bpf,0.8675117275291492,0.7527081718763455
+isic2018,efficientnet_v2_s,focal_ce,Focal,4096,official_test,shared_affine_bpf,0.7515927024825819,0.6756968327885364
+isic2018,efficientnet_v2_s,focal_ce,Focal,6666,split,shared_affine_bpf,0.8224421919543871,0.6656237598545883
+isic2018,efficientnet_v2_s,focal_ce,Focal,6666,official_test,shared_affine_bpf,0.7299123069041308,0.6244956745993148
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,23,split,shared_affine_bpf,0.8475519254264897,0.8150918393122778
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,23,official_test,shared_affine_bpf,0.7303880726503121,0.7072110415047129
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,89,split,shared_affine_bpf,0.8430800036200733,0.7490566232175865
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,89,official_test,shared_affine_bpf,0.7526808789266927,0.7121172222050657
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,314,split,shared_affine_bpf,0.8715043667134259,0.796001334745596
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,314,official_test,shared_affine_bpf,0.6815193342966896,0.6887616244701816
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,512,split,shared_affine_bpf,0.8446106158649712,0.7277251991595409
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,512,official_test,shared_affine_bpf,0.7249262436789412,0.7023550995499102
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,777,split,shared_affine_bpf,0.873153008431754,0.8497417076564009
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,777,official_test,shared_affine_bpf,0.749580601984606,0.7356228933913874
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,2025,split,shared_affine_bpf,0.8812099340844985,0.8422649141134702
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,2025,official_test,shared_affine_bpf,0.7250033590790576,0.7099352977784459
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,4096,split,shared_affine_bpf,0.882616860491425,0.8525265025897235
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,4096,official_test,shared_affine_bpf,0.7434502917843957,0.7018082999304626
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,6666,split,shared_affine_bpf,0.8593216887641975,0.7664811379097094
+isic2018,efficientnet_v2_s,class_balanced_ce,CB-CE,6666,official_test,shared_affine_bpf,0.7469444689555066,0.6646402227006832
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,23,split,shared_affine_bpf,0.8513284914852859,0.6831776962740356
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,23,official_test,shared_affine_bpf,0.762430962154605,0.712096126786994
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,89,split,shared_affine_bpf,0.8429661221473068,0.6711988883531596
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,89,official_test,shared_affine_bpf,0.7486874533509386,0.6565868342328122
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,314,split,shared_affine_bpf,0.8920905169163008,0.8159806444453671
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,314,official_test,shared_affine_bpf,0.7662867959246797,0.7130116998115665
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,512,split,shared_affine_bpf,0.8548976575108979,0.7539862015684549
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,512,official_test,shared_affine_bpf,0.7566732500289495,0.7287992267136697
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,777,split,shared_affine_bpf,0.8292173854020544,0.7569460967046507
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,777,official_test,shared_affine_bpf,0.7465692028231382,0.7520794835865591
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,2025,split,shared_affine_bpf,0.8617893720681177,0.7446502984387456
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,2025,official_test,shared_affine_bpf,0.746482678727421,0.6878930444612041
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,4096,split,shared_affine_bpf,0.868901307751482,0.729718443485015
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,4096,official_test,shared_affine_bpf,0.7472528985710937,0.6829346008665463
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,6666,split,shared_affine_bpf,0.9005086957177549,0.8147245393612647
+isic2018,efficientnet_v2_s,graph_soft,Graph-Soft,6666,official_test,shared_affine_bpf,0.7208029394681926,0.6916612426248976
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,23,split,shared_affine_bpf,0.8779631808377453,0.7724865525240995
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,23,official_test,shared_affine_bpf,0.7334441394072647,0.6597255544449104
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,89,split,shared_affine_bpf,0.8430800036200733,0.7484422633973979
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,89,official_test,shared_affine_bpf,0.732063358504666,0.7132515751554162
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,314,split,shared_affine_bpf,0.8791035039292879,0.8349877387761858
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,314,official_test,shared_affine_bpf,0.7166087425520323,0.6877820293018578
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,512,split,shared_affine_bpf,0.9043912243389596,0.8207370005636229
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,512,official_test,shared_affine_bpf,0.7487678827196689,0.7333616840569606
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,777,split,shared_affine_bpf,0.8368708237175136,0.7181628897245579
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,777,official_test,shared_affine_bpf,0.7222578021474538,0.6447486764656711
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,2025,split,shared_affine_bpf,0.8457120985866631,0.7436810616270363
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,2025,official_test,shared_affine_bpf,0.7203389044681879,0.7034560365098187
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,4096,split,shared_affine_bpf,0.862521682730742,0.8408951459371627
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,4096,official_test,shared_affine_bpf,0.7190411944831242,0.7135988539812316
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,6666,split,shared_affine_bpf,0.8442165558019216,0.6774035494333775
+isic2018,efficientnet_v2_s,graph_logit,Graph-Logit,6666,official_test,shared_affine_bpf,0.7433714865689335,0.6697554327817307
+isic2018,efficientnet_v2_s,slgr,SLGR,23,split,shared_affine_bpf,0.8647906390937751,0.7690544778405916
+isic2018,efficientnet_v2_s,slgr,SLGR,23,official_test,shared_affine_bpf,0.7669950474241605,0.7264316574526557
+isic2018,efficientnet_v2_s,slgr,SLGR,89,split,shared_affine_bpf,0.8156658672338114,0.7637853041188843
+isic2018,efficientnet_v2_s,slgr,SLGR,89,official_test,shared_affine_bpf,0.7357092247983549,0.7001028234931554
+isic2018,efficientnet_v2_s,slgr,SLGR,314,split,shared_affine_bpf,0.8990712249423051,0.745174038358161
+isic2018,efficientnet_v2_s,slgr,SLGR,314,official_test,shared_affine_bpf,0.7313286849694653,0.6510970128094697
+isic2018,efficientnet_v2_s,slgr,SLGR,512,split,shared_affine_bpf,0.8503966996998356,0.7362369025175381
+isic2018,efficientnet_v2_s,slgr,SLGR,512,official_test,shared_affine_bpf,0.7330174339432005,0.7140218912988402
+isic2018,efficientnet_v2_s,slgr,SLGR,777,split,shared_affine_bpf,0.8788621657088556,0.8059743548074251
+isic2018,efficientnet_v2_s,slgr,SLGR,777,official_test,shared_affine_bpf,0.7444030041747373,0.6642825928321835
+isic2018,efficientnet_v2_s,slgr,SLGR,2025,split,shared_affine_bpf,0.8628738856961853,0.763909331301222
+isic2018,efficientnet_v2_s,slgr,SLGR,2025,official_test,shared_affine_bpf,0.7338657598236982,0.6884039983108889
+isic2018,efficientnet_v2_s,slgr,SLGR,4096,split,shared_affine_bpf,0.8717072416549768,0.8504998508201761
+isic2018,efficientnet_v2_s,slgr,SLGR,4096,official_test,shared_affine_bpf,0.7238695802050433,0.7148428224858518
+isic2018,efficientnet_v2_s,slgr,SLGR,6666,split,shared_affine_bpf,0.875882015777486,0.7307260200117344
+isic2018,efficientnet_v2_s,slgr,SLGR,6666,official_test,shared_affine_bpf,0.7472346322320372,0.6779571966443011
+isic2018,convnext_tiny,ce,CE,23,split,shared_affine_bpf,0.8931961476386564,0.8465377417342482
+isic2018,convnext_tiny,ce,CE,23,official_test,shared_affine_bpf,0.770726017004826,0.720594784938103
+isic2018,convnext_tiny,ce,CE,89,split,shared_affine_bpf,0.8906409792298293,0.8141904167933224
+isic2018,convnext_tiny,ce,CE,89,official_test,shared_affine_bpf,0.722737856280876,0.7202427471856148
+isic2018,convnext_tiny,ce,CE,314,split,shared_affine_bpf,0.8151307751481968,0.7261693109150736
+isic2018,convnext_tiny,ce,CE,314,official_test,shared_affine_bpf,0.7330781162478907,0.6907143870071346
+isic2018,convnext_tiny,ce,CE,512,split,shared_affine_bpf,0.8991481515000679,0.8728142882897364
+isic2018,convnext_tiny,ce,CE,512,official_test,shared_affine_bpf,0.7367595042912415,0.732289201466822
+isic2018,convnext_tiny,ce,CE,777,split,shared_affine_bpf,0.7367335626046427,0.6521246179631274
+isic2018,convnext_tiny,ce,CE,777,official_test,shared_affine_bpf,0.7677803394707616,0.7074007385776975
+isic2018,convnext_tiny,ce,CE,2025,split,shared_affine_bpf,0.8979867113142374,0.865009662401546
+isic2018,convnext_tiny,ce,CE,2025,official_test,shared_affine_bpf,0.7124404546281837,0.7305784512063943
+isic2018,convnext_tiny,ce,CE,4096,split,shared_affine_bpf,0.7732438873553856,0.7424987288969052
+isic2018,convnext_tiny,ce,CE,4096,official_test,shared_affine_bpf,0.7322227617569105,0.7278836964122201
+isic2018,convnext_tiny,ce,CE,6666,split,shared_affine_bpf,0.8409045658174579,0.7497273368192702
+isic2018,convnext_tiny,ce,CE,6666,official_test,shared_affine_bpf,0.7266065892928063,0.6711376338386151
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,23,split,shared_affine_bpf,0.8869907386457909,0.8214205847965105
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,23,official_test,shared_affine_bpf,0.7636789234090395,0.7026991390004361
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,89,split,shared_affine_bpf,0.8715390590826131,0.8040774334425128
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,89,official_test,shared_affine_bpf,0.7549539689223627,0.7273667300782245
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,314,split,shared_affine_bpf,0.9023006320044648,0.8532017449058316
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,314,official_test,shared_affine_bpf,0.7570581903821768,0.7196813712705801
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,512,split,shared_affine_bpf,0.8743223675279425,0.7817339829485018
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,512,official_test,shared_affine_bpf,0.7440252669063195,0.6905960850732077
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,777,split,shared_affine_bpf,0.8980677858726639,0.7968503140699191
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,777,official_test,shared_affine_bpf,0.7258656761074499,0.6873734068713064
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,2025,split,shared_affine_bpf,0.8786325173084755,0.8005720683054103
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,2025,official_test,shared_affine_bpf,0.720660016341797,0.6579654592029227
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,4096,split,shared_affine_bpf,0.7317122192557733,0.7055283514299908
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,4096,official_test,shared_affine_bpf,0.7443707412360933,0.7203449436292149
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,6666,split,shared_affine_bpf,0.917293391857852,0.8655138065332968
+isic2018,convnext_tiny,label_smoothing_ce,Uniform LS,6666,official_test,shared_affine_bpf,0.7575803273396687,0.7168514642405531
+isic2018,convnext_tiny,focal_ce,Focal,23,split,shared_affine_bpf,0.8920347074528259,0.7721004639257718
+isic2018,convnext_tiny,focal_ce,Focal,23,official_test,shared_affine_bpf,0.7296639147945309,0.7051503680961232
+isic2018,convnext_tiny,focal_ce,Focal,89,split,shared_affine_bpf,0.8709191215288776,0.7742453771576555
+isic2018,convnext_tiny,focal_ce,Focal,89,official_test,shared_affine_bpf,0.7443297775362347,0.7087068684513994
+isic2018,convnext_tiny,focal_ce,Focal,314,split,shared_affine_bpf,0.8758529797728404,0.7550254367481257
+isic2018,convnext_tiny,focal_ce,Focal,314,official_test,shared_affine_bpf,0.7032698360821504,0.6413223022227769
+isic2018,convnext_tiny,focal_ce,Focal,512,split,shared_affine_bpf,0.8876106761995264,0.7842643166844979
+isic2018,convnext_tiny,focal_ce,Focal,512,official_test,shared_affine_bpf,0.7533251146428189,0.7107544349259592
+isic2018,convnext_tiny,focal_ce,Focal,777,split,shared_affine_bpf,0.8932851411074408,0.7478105061730289
+isic2018,convnext_tiny,focal_ce,Focal,777,official_test,shared_affine_bpf,0.7249112012971369,0.6701217531558593
+isic2018,convnext_tiny,focal_ce,Focal,2025,split,shared_affine_bpf,0.8762511878365536,0.7815216698423215
+isic2018,convnext_tiny,focal_ce,Focal,2025,official_test,shared_affine_bpf,0.7214044130381855,0.6997715599390778
+isic2018,convnext_tiny,focal_ce,Focal,4096,split,shared_affine_bpf,0.8935068705974629,0.8623822256175196
+isic2018,convnext_tiny,focal_ce,Focal,4096,official_test,shared_affine_bpf,0.7449397943687125,0.7351445560126407
+isic2018,convnext_tiny,focal_ce,Focal,6666,split,shared_affine_bpf,0.8776117320542408,0.8344603138886985
+isic2018,convnext_tiny,focal_ce,Focal,6666,official_test,shared_affine_bpf,0.7421079910553942,0.7258121702011489
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,23,split,shared_affine_bpf,0.8985508394044979,0.8842092714541694
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,23,official_test,shared_affine_bpf,0.7354501913383399,0.7349285893143939
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,89,split,shared_affine_bpf,0.8973004057498831,0.8352344094898371
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,89,official_test,shared_affine_bpf,0.7596792594564008,0.7685235120698558
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,314,split,shared_affine_bpf,0.9114473505588488,0.8795036662683721
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,314,official_test,shared_affine_bpf,0.7347932392679406,0.7221934493132902
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,512,split,shared_affine_bpf,0.9104597493099236,0.8698195419692256
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,512,official_test,shared_affine_bpf,0.7444413920724848,0.7267756175698944
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,777,split,shared_affine_bpf,0.9025555454997964,0.8116830835265809
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,777,official_test,shared_affine_bpf,0.756648903146173,0.721438186778338
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,2025,split,shared_affine_bpf,0.8832782780517973,0.7607010557753268
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,2025,official_test,shared_affine_bpf,0.7457145751681652,0.6782069471653294
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,4096,split,shared_affine_bpf,0.8746315821228714,0.8303418976474736
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,4096,official_test,shared_affine_bpf,0.7386368040449264,0.7172339925316636
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,6666,split,shared_affine_bpf,0.8644335339457291,0.7406750912886846
+isic2018,convnext_tiny,class_balanced_ce,CB-CE,6666,official_test,shared_affine_bpf,0.7657717075188598,0.7008101772175063
+isic2018,convnext_tiny,graph_soft,Graph-Soft,23,split,shared_affine_bpf,0.8686252771618624,0.7492149553823563
+isic2018,convnext_tiny,graph_soft,Graph-Soft,23,official_test,shared_affine_bpf,0.7770483109963359,0.7022506440530487
+isic2018,convnext_tiny,graph_soft,Graph-Soft,89,split,shared_affine_bpf,0.8617603360634719,0.753688458434221
+isic2018,convnext_tiny,graph_soft,Graph-Soft,89,official_test,shared_affine_bpf,0.7869577757462779,0.7333936611682541
+isic2018,convnext_tiny,graph_soft,Graph-Soft,314,split,shared_affine_bpf,0.900935939786114,0.8789754563870771
+isic2018,convnext_tiny,graph_soft,Graph-Soft,314,official_test,shared_affine_bpf,0.7556495078672355,0.7663451734229408
+isic2018,convnext_tiny,graph_soft,Graph-Soft,512,split,shared_affine_bpf,0.9086120035597388,0.8888892170227445
+isic2018,convnext_tiny,graph_soft,Graph-Soft,512,official_test,shared_affine_bpf,0.8007508147293281,0.7703740989390325
+isic2018,convnext_tiny,graph_soft,Graph-Soft,777,split,shared_affine_bpf,0.8974727363229106,0.8028569800146813
+isic2018,convnext_tiny,graph_soft,Graph-Soft,777,official_test,shared_affine_bpf,0.7539275182523196,0.6987343986181405
+isic2018,convnext_tiny,graph_soft,Graph-Soft,2025,split,shared_affine_bpf,0.9108500384632788,0.8683135604189717
+isic2018,convnext_tiny,graph_soft,Graph-Soft,2025,official_test,shared_affine_bpf,0.7520086137513861,0.7388127399237606
+isic2018,convnext_tiny,graph_soft,Graph-Soft,4096,split,shared_affine_bpf,0.8769755795888201,0.7913709254301589
+isic2018,convnext_tiny,graph_soft,Graph-Soft,4096,official_test,shared_affine_bpf,0.7626475450974203,0.7210556717915307
+isic2018,convnext_tiny,graph_soft,Graph-Soft,6666,split,shared_affine_bpf,0.8854537158544128,0.8562447157795824
+isic2018,convnext_tiny,graph_soft,Graph-Soft,6666,official_test,shared_affine_bpf,0.7426587331233149,0.7206189528763511
+isic2018,convnext_tiny,graph_logit,Graph-Logit,23,split,shared_affine_bpf,0.8663023967902017,0.743076923076923
+isic2018,convnext_tiny,graph_logit,Graph-Logit,23,official_test,shared_affine_bpf,0.755429606301922,0.6860516772670466
+isic2018,convnext_tiny,graph_logit,Graph-Logit,89,split,shared_affine_bpf,0.862048433564113,0.751127571490995
+isic2018,convnext_tiny,graph_logit,Graph-Logit,89,official_test,shared_affine_bpf,0.792527719887425,0.7630630500437201
+isic2018,convnext_tiny,graph_logit,Graph-Logit,314,split,shared_affine_bpf,0.8944424332926075,0.8719107896323086
+isic2018,convnext_tiny,graph_logit,Graph-Logit,314,official_test,shared_affine_bpf,0.7276653749460414,0.7436594088926821
+isic2018,convnext_tiny,graph_logit,Graph-Logit,512,split,shared_affine_bpf,0.9024065945668732,0.8726488467727517
+isic2018,convnext_tiny,graph_logit,Graph-Logit,512,official_test,shared_affine_bpf,0.7824669413678051,0.7626093529877389
+isic2018,convnext_tiny,graph_logit,Graph-Logit,777,split,shared_affine_bpf,0.890021041676094,0.7954833782398288
+isic2018,convnext_tiny,graph_logit,Graph-Logit,777,official_test,shared_affine_bpf,0.7464351482314965,0.6987577014433138
+isic2018,convnext_tiny,graph_logit,Graph-Logit,2025,split,shared_affine_bpf,0.9263843009487608,0.8711732711732711
+isic2018,convnext_tiny,graph_logit,Graph-Logit,2025,official_test,shared_affine_bpf,0.7378332294411869,0.720810193220529
+isic2018,convnext_tiny,graph_logit,Graph-Logit,4096,split,shared_affine_bpf,0.8761233539979185,0.7791146761734996
+isic2018,convnext_tiny,graph_logit,Graph-Logit,4096,official_test,shared_affine_bpf,0.7461625651140266,0.7034268020828087
+isic2018,convnext_tiny,graph_logit,Graph-Logit,6666,split,shared_affine_bpf,0.8873014616045974,0.8481090117186962
+isic2018,convnext_tiny,graph_logit,Graph-Logit,6666,official_test,shared_affine_bpf,0.7444085347622919,0.7269727392548635
+isic2018,convnext_tiny,slgr,SLGR,23,split,shared_affine_bpf,0.8663023967902017,0.743076923076923
+isic2018,convnext_tiny,slgr,SLGR,23,official_test,shared_affine_bpf,0.7816508604913721,0.6907314015775767
+isic2018,convnext_tiny,slgr,SLGR,89,split,shared_affine_bpf,0.8517825090124741,0.735737174702692
+isic2018,convnext_tiny,slgr,SLGR,89,official_test,shared_affine_bpf,0.7924026437145896,0.7271406197130826
+isic2018,convnext_tiny,slgr,SLGR,314,split,shared_affine_bpf,0.8888011523900026,0.8719749381749738
+isic2018,convnext_tiny,slgr,SLGR,314,official_test,shared_affine_bpf,0.7371104287185314,0.7491879761147479
+isic2018,convnext_tiny,slgr,SLGR,512,split,shared_affine_bpf,0.9058909151243648,0.8820460068085205
+isic2018,convnext_tiny,slgr,SLGR,512,official_test,shared_affine_bpf,0.7978931054457009,0.7654699203465932
+isic2018,convnext_tiny,slgr,SLGR,777,split,shared_affine_bpf,0.8923439220477548,0.7818329033550493
+isic2018,convnext_tiny,slgr,SLGR,777,official_test,shared_affine_bpf,0.7463151174294093,0.677981633425745
+isic2018,convnext_tiny,slgr,SLGR,2025,split,shared_affine_bpf,0.9275457411345912,0.8767597819269551
+isic2018,convnext_tiny,slgr,SLGR,2025,official_test,shared_affine_bpf,0.7534292071117858,0.7355904848882788
+isic2018,convnext_tiny,slgr,SLGR,4096,split,shared_affine_bpf,0.8761233539979185,0.7791146761734996
+isic2018,convnext_tiny,slgr,SLGR,4096,official_test,shared_affine_bpf,0.7638078631319264,0.719961874428693
+isic2018,convnext_tiny,slgr,SLGR,6666,split,shared_affine_bpf,0.8831308354827518,0.8498182541001859
+isic2018,convnext_tiny,slgr,SLGR,6666,official_test,shared_affine_bpf,0.7639682197615993,0.7246395332087243
+isic2018,resnet50,ce,CE,23,split,shared_affine_bpf,0.828622335852301,0.7399497538345591
+isic2018,resnet50,ce,CE,23,official_test,shared_affine_bpf,0.6511626216790699,0.6360426754302263
+isic2018,resnet50,ce,CE,89,split,shared_affine_bpf,0.8563841501123731,0.7413408841797589
+isic2018,resnet50,ce,CE,89,official_test,shared_affine_bpf,0.7239186616331217,0.6971191599627494
+isic2018,resnet50,ce,CE,314,split,shared_affine_bpf,0.8518405810217657,0.8238803715009217
+isic2018,resnet50,ce,CE,314,official_test,shared_affine_bpf,0.696878542504809,0.6883581276602412
+isic2018,resnet50,ce,CE,512,split,shared_affine_bpf,0.8808158740214489,0.7749761312738018
+isic2018,resnet50,ce,CE,512,official_test,shared_affine_bpf,0.7065495570832273,0.7181687572679183
+isic2018,resnet50,ce,CE,777,split,shared_affine_bpf,0.6916866524880463,0.6532991282568164
+isic2018,resnet50,ce,CE,777,official_test,shared_affine_bpf,0.6990367206367775,0.6964913813399248
+isic2018,resnet50,ce,CE,2025,split,shared_affine_bpf,0.8759363168770834,0.7998977209572844
+isic2018,resnet50,ce,CE,2025,official_test,shared_affine_bpf,0.6874816211225651,0.665782131203703
+isic2018,resnet50,ce,CE,4096,split,shared_affine_bpf,0.8467343922047755,0.7708568900370236
+isic2018,resnet50,ce,CE,4096,official_test,shared_affine_bpf,0.6967318952716319,0.6946624923345303
+isic2018,resnet50,ce,CE,6666,split,shared_affine_bpf,0.8850924627057032,0.8723138345853647
+isic2018,resnet50,ce,CE,6666,official_test,shared_affine_bpf,0.6647444611353207,0.6924933620874197
+isic2018,resnet50,label_smoothing_ce,Uniform LS,23,split,shared_affine_bpf,0.8555028885168259,0.7561687508102821
+isic2018,resnet50,label_smoothing_ce,Uniform LS,23,official_test,shared_affine_bpf,0.6307780072540876,0.6343426597408369
+isic2018,resnet50,label_smoothing_ce,Uniform LS,89,split,shared_affine_bpf,0.8492605246089566,0.8011748804289823
+isic2018,resnet50,label_smoothing_ce,Uniform LS,89,official_test,shared_affine_bpf,0.6788210218747784,0.6588374452172799
+isic2018,resnet50,label_smoothing_ce,Uniform LS,314,split,shared_affine_bpf,0.8547528545786385,0.8023675924902299
+isic2018,resnet50,label_smoothing_ce,Uniform LS,314,official_test,shared_affine_bpf,0.6705093579075391,0.6890676005681919
+isic2018,resnet50,label_smoothing_ce,Uniform LS,512,split,shared_affine_bpf,0.8686731677149796,0.7705974133393488
+isic2018,resnet50,label_smoothing_ce,Uniform LS,512,official_test,shared_affine_bpf,0.6994551507892762,0.7081087243750857
+isic2018,resnet50,label_smoothing_ce,Uniform LS,777,split,shared_affine_bpf,0.8826768179555636,0.8522045279715845
+isic2018,resnet50,label_smoothing_ce,Uniform LS,777,official_test,shared_affine_bpf,0.6941670395119087,0.6928422997433702
+isic2018,resnet50,label_smoothing_ce,Uniform LS,2025,split,shared_affine_bpf,0.8570067273028946,0.8102626045926008
+isic2018,resnet50,label_smoothing_ce,Uniform LS,2025,official_test,shared_affine_bpf,0.7002319806597729,0.6706818094698258
+isic2018,resnet50,label_smoothing_ce,Uniform LS,4096,split,shared_affine_bpf,0.8889154109537385,0.8433887283763367
+isic2018,resnet50,label_smoothing_ce,Uniform LS,4096,official_test,shared_affine_bpf,0.5800145780401881,0.5497036763775048
+isic2018,resnet50,label_smoothing_ce,Uniform LS,6666,split,shared_affine_bpf,0.8887879542060727,0.8291975910554378
+isic2018,resnet50,label_smoothing_ce,Uniform LS,6666,official_test,shared_affine_bpf,0.7002394973519203,0.687282849496817
+isic2018,resnet50,focal_ce,Focal,23,split,shared_affine_bpf,0.8305221201562665,0.7185227115798225
+isic2018,resnet50,focal_ce,Focal,23,official_test,shared_affine_bpf,0.6943632163160395,0.6668839505211629
+isic2018,resnet50,focal_ce,Focal,89,split,shared_affine_bpf,0.8791325399339337,0.8069355432295741
+isic2018,resnet50,focal_ce,Focal,89,official_test,shared_affine_bpf,0.6747137114247111,0.6648226734798802
+isic2018,resnet50,focal_ce,Focal,314,split,shared_affine_bpf,0.8636397574550886,0.6954110076838237
+isic2018,resnet50,focal_ce,Focal,314,official_test,shared_affine_bpf,0.7181143953602208,0.6540258291844883
+isic2018,resnet50,focal_ce,Focal,512,split,shared_affine_bpf,0.8838156326832285,0.7793547448719862
+isic2018,resnet50,focal_ce,Focal,512,official_test,shared_affine_bpf,0.6775569461890739,0.6252002544545698
+isic2018,resnet50,focal_ce,Focal,777,split,shared_affine_bpf,0.8648392838288308,0.8182517275684977
+isic2018,resnet50,focal_ce,Focal,777,official_test,shared_affine_bpf,0.7017135996606504,0.6766056681291127
+isic2018,resnet50,focal_ce,Focal,2025,split,shared_affine_bpf,0.8861011810489162,0.8790393474076812
+isic2018,resnet50,focal_ce,Focal,2025,official_test,shared_affine_bpf,0.6858271962223536,0.691996040495595
+isic2018,resnet50,focal_ce,Focal,4096,split,shared_affine_bpf,0.8685962411572168,0.8166874920311106
+isic2018,resnet50,focal_ce,Focal,4096,official_test,shared_affine_bpf,0.6868138720202523,0.6642672798033671
+isic2018,resnet50,focal_ce,Focal,6666,split,shared_affine_bpf,0.8975926512511878,0.8533301257755176
+isic2018,resnet50,focal_ce,Focal,6666,official_test,shared_affine_bpf,0.7388912065837514,0.7267060045654492
+isic2018,resnet50,class_balanced_ce,CB-CE,23,split,shared_affine_bpf,0.8322152586089869,0.708562270116892
+isic2018,resnet50,class_balanced_ce,CB-CE,23,official_test,shared_affine_bpf,0.6858793076434531,0.6448138330316159
+isic2018,resnet50,class_balanced_ce,CB-CE,89,split,shared_affine_bpf,0.8863334690860823,0.7691129625091888
+isic2018,resnet50,class_balanced_ce,CB-CE,89,official_test,shared_affine_bpf,0.6955088725960434,0.6826450389454549
+isic2018,resnet50,class_balanced_ce,CB-CE,314,split,shared_affine_bpf,0.876791182104771,0.716230759357444
+isic2018,resnet50,class_balanced_ce,CB-CE,314,official_test,shared_affine_bpf,0.6746261683741037,0.6024172854000797
+isic2018,resnet50,class_balanced_ce,CB-CE,512,split,shared_affine_bpf,0.8111924370635172,0.6732818423812212
+isic2018,resnet50,class_balanced_ce,CB-CE,512,official_test,shared_affine_bpf,0.704342810892965,0.6361652452377635
+isic2018,resnet50,class_balanced_ce,CB-CE,777,split,shared_affine_bpf,0.8660686003891579,0.7667223049124942
+isic2018,resnet50,class_balanced_ce,CB-CE,777,official_test,shared_affine_bpf,0.7042082801908192,0.674253112463394
+isic2018,resnet50,class_balanced_ce,CB-CE,2025,split,shared_affine_bpf,0.8703972276271928,0.7971293745603469
+isic2018,resnet50,class_balanced_ce,CB-CE,2025,official_test,shared_affine_bpf,0.6777769045076009,0.6873476474671729
+isic2018,resnet50,class_balanced_ce,CB-CE,4096,split,shared_affine_bpf,0.8483694586482043,0.753330676761639
+isic2018,resnet50,class_balanced_ce,CB-CE,4096,official_test,shared_affine_bpf,0.7094213682852561,0.7070404269260132
+isic2018,resnet50,class_balanced_ce,CB-CE,6666,split,shared_affine_bpf,0.861211668702958,0.8128825046701635
+isic2018,resnet50,class_balanced_ce,CB-CE,6666,official_test,shared_affine_bpf,0.7011975760658297,0.6766362669055971
+isic2018,resnet50,graph_soft,Graph-Soft,23,split,shared_affine_bpf,0.8765604024314826,0.7619475610992048
+isic2018,resnet50,graph_soft,Graph-Soft,23,official_test,shared_affine_bpf,0.726906055680188,0.6807421084979653
+isic2018,resnet50,graph_soft,Graph-Soft,89,split,shared_affine_bpf,0.8650519631355867,0.7257328750456222
+isic2018,resnet50,graph_soft,Graph-Soft,89,official_test,shared_affine_bpf,0.7385233304087897,0.691292227990029
+isic2018,resnet50,graph_soft,Graph-Soft,314,split,shared_affine_bpf,0.8665904942908427,0.7580026285135532
+isic2018,resnet50,graph_soft,Graph-Soft,314,official_test,shared_affine_bpf,0.7206477171730024,0.6792089174861753
+isic2018,resnet50,graph_soft,Graph-Soft,512,split,shared_affine_bpf,0.8462592575832995,0.7109838065820605
+isic2018,resnet50,graph_soft,Graph-Soft,512,official_test,shared_affine_bpf,0.7329914584950316,0.6546265121481093
+isic2018,resnet50,graph_soft,Graph-Soft,777,split,shared_affine_bpf,0.864818166734543,0.815684217886861
+isic2018,resnet50,graph_soft,Graph-Soft,777,official_test,shared_affine_bpf,0.7074972686954946,0.6745066993296965
+isic2018,resnet50,graph_soft,Graph-Soft,2025,split,shared_affine_bpf,0.8660701087530356,0.7522156244197239
+isic2018,resnet50,graph_soft,Graph-Soft,2025,official_test,shared_affine_bpf,0.7240714368675516,0.7301951988594434
+isic2018,resnet50,graph_soft,Graph-Soft,4096,split,shared_affine_bpf,0.8685151665987902,0.7456917076197961
+isic2018,resnet50,graph_soft,Graph-Soft,4096,official_test,shared_affine_bpf,0.6999664381722982,0.6812988498586746
+isic2018,resnet50,graph_soft,Graph-Soft,6666,split,shared_affine_bpf,0.8738668416368764,0.7286876135267184
+isic2018,resnet50,graph_soft,Graph-Soft,6666,official_test,shared_affine_bpf,0.7165243065877535,0.6756161693837408
+isic2018,resnet50,graph_logit,Graph-Logit,23,split,shared_affine_bpf,0.8770992654267916,0.8177397318760141
+isic2018,resnet50,graph_logit,Graph-Logit,23,official_test,shared_affine_bpf,0.7016800168118966,0.6906876044727628
+isic2018,resnet50,graph_logit,Graph-Logit,89,split,shared_affine_bpf,0.8856939228019368,0.7533591906479699
+isic2018,resnet50,graph_logit,Graph-Logit,89,official_test,shared_affine_bpf,0.714642237895994,0.6750059062825853
+isic2018,resnet50,graph_logit,Graph-Logit,314,split,shared_affine_bpf,0.8689903012202664,0.7861378952151908
+isic2018,resnet50,graph_logit,Graph-Logit,314,official_test,shared_affine_bpf,0.6899553069648923,0.6914053360027099
+isic2018,resnet50,graph_logit,Graph-Logit,512,split,shared_affine_bpf,0.8434993287780744,0.8029866588716421
+isic2018,resnet50,graph_logit,Graph-Logit,512,official_test,shared_affine_bpf,0.738023587076638,0.7209176862952235
+isic2018,resnet50,graph_logit,Graph-Logit,777,split,shared_affine_bpf,0.8556050801695402,0.8281686199200574
+isic2018,resnet50,graph_logit,Graph-Logit,777,official_test,shared_affine_bpf,0.7058566790682709,0.6888394348435675
+isic2018,resnet50,graph_logit,Graph-Logit,2025,split,shared_affine_bpf,0.8738683500007542,0.7512471746592427
+isic2018,resnet50,graph_logit,Graph-Logit,2025,official_test,shared_affine_bpf,0.7320574947312245,0.7062645503877841
+isic2018,resnet50,graph_logit,Graph-Logit,4096,split,shared_affine_bpf,0.8563125028281823,0.7393694500939837
+isic2018,resnet50,graph_logit,Graph-Logit,4096,official_test,shared_affine_bpf,0.6914917047556662,0.6708253964982104
+isic2018,resnet50,graph_logit,Graph-Logit,6666,split,shared_affine_bpf,0.8875548667360514,0.758012955954161
+isic2018,resnet50,graph_logit,Graph-Logit,6666,official_test,shared_affine_bpf,0.7166859265637012,0.679267599877358
+isic2018,resnet50,slgr,SLGR,23,split,shared_affine_bpf,0.874233374059158,0.8472032980470251
+isic2018,resnet50,slgr,SLGR,23,official_test,shared_affine_bpf,0.7234408918477678,0.7009376677472553
+isic2018,resnet50,slgr,SLGR,89,split,shared_affine_bpf,0.8280582077620405,0.7260639946783927
+isic2018,resnet50,slgr,SLGR,89,official_test,shared_affine_bpf,0.7272210028815469,0.7269072540071815
+isic2018,resnet50,slgr,SLGR,314,split,shared_affine_bpf,0.879482103262591,0.8057216826124389
+isic2018,resnet50,slgr,SLGR,314,official_test,shared_affine_bpf,0.711870398923959,0.6766513137963566
+isic2018,resnet50,slgr,SLGR,512,split,shared_affine_bpf,0.856258201728585,0.827388723747353
+isic2018,resnet50,slgr,SLGR,512,official_test,shared_affine_bpf,0.729772629533701,0.7002722723060684
+isic2018,resnet50,slgr,SLGR,777,split,shared_affine_bpf,0.8545326334524941,0.7292882593394102
+isic2018,resnet50,slgr,SLGR,777,official_test,shared_affine_bpf,0.691486864864994,0.6601823925243281
+isic2018,resnet50,slgr,SLGR,2025,split,shared_affine_bpf,0.8928658159494397,0.7491182367288561
+isic2018,resnet50,slgr,SLGR,2025,official_test,shared_affine_bpf,0.7273928125433937,0.6729628725626097
+isic2018,resnet50,slgr,SLGR,4096,split,shared_affine_bpf,0.8579068434469131,0.7835337887156693
+isic2018,resnet50,slgr,SLGR,4096,official_test,shared_affine_bpf,0.7141392432272445,0.7026174250878002
+isic2018,resnet50,slgr,SLGR,6666,split,shared_affine_bpf,0.8611403985097364,0.7211030924538832
+isic2018,resnet50,slgr,SLGR,6666,official_test,shared_affine_bpf,0.7071787189443969,0.6507847259651113

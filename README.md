@@ -2,15 +2,20 @@
 
 This repository contains the cleaned source code for the paper:
 
-**Structured Label-Graph Regularization for Skin Lesion Classification**
+**Graph-Structured Label Consistency Learning for Skin Lesion Classification**
+
+Revision note: this release is synced to the revised no-BPF primary results and
+reviewer analyses.
 
 SLGR adds label-space structure to skin lesion classification through two graph-aware training branches:
 
 - **Graph-Soft**: graph-aware soft supervision.
 - **Graph-Logit**: graph-structured logit consistency.
-- **BPF**: a validation-fitted inference-time probability/branch adjustment used only for graph-method final reporting.
+- **BPF**: an optional validation-fitted inference-time probability/branch
+  adjustment reported only as a component/fairness analysis, not as part of the
+  primary training contribution.
 
-The release is intentionally lightweight. It includes source code, experiment configs, split definitions, and curated result summaries. It does **not** include raw ISIC images, official challenge labels, model checkpoints, training logs, or large intermediate outputs.
+The release is intentionally lightweight. It includes source code, experiment configs, split definitions, and curated result summaries. It does **not** include raw ISIC images, official challenge labels, model checkpoints, training logs, large intermediate outputs, or exploratory extra-dataset experiments.
 
 ## Repository Layout
 
@@ -36,7 +41,9 @@ The code expects a CUDA-capable PyTorch installation for full-scale reproduction
 
 ## Data
 
-Download ISIC 2018 and ISIC 2019 from the official ISIC challenge pages and place them under `data/raw/` as described in [data/README.md](data/README.md).
+Download ISIC 2019 and the ISIC 2018 Task 3/HAM10000 benchmark files from the
+official challenge pages and place them under `data/raw/` as described in
+[data/README.md](data/README.md).
 
 Raw images and official challenge files are excluded from this repository because of size and dataset redistribution constraints.
 
@@ -62,10 +69,15 @@ python3 scripts/run_matrix.py \
   --methods ce label_smoothing_ce focal_ce class_balanced_ce graph_soft graph_logit slgr \
   --seeds 23 89 314 512 777 2025 4096 6666 \
   --experiment-tag-base slgr_random8_v1 \
+  --skip-final-bpf \
   --output-dir outputs/aggregates/slgr_random8_v1
 ```
 
-The matrix runner builds label graphs from validation confusion matrices only, fits BPF parameters on validation predictions only, and then applies the frozen parameters to held-out official-test predictions.
+The matrix runner builds label graphs from validation confusion matrices only.
+With `--skip-final-bpf`, it reproduces the revised manuscript's primary no-BPF
+comparison. To reproduce the optional BPF component analysis, rerun without
+`--skip-final-bpf`; BPF parameters are fitted on validation predictions only and
+then frozen before held-out official-test evaluation.
 
 ## Sensitivity Experiments
 
