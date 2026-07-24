@@ -1,19 +1,24 @@
-# SLGR Skin Lesion Classification
+# Graph-Structured Label Consistency Learning for Skin Lesion Classification
 
-This repository contains the cleaned source code for the paper:
+This repository contains the cleaned source code and curated result summaries
+for the paper **Graph-Structured Label Consistency Learning for Skin Lesion
+Classification**.
 
-**Graph-Structured Label Consistency Learning for Skin Lesion Classification**
+## Manuscript Alignment
 
-Revision note: this release is synced to the revised no-BPF primary results and
-reviewer analyses.
+- **Primary method:** Structured Label-Graph Regularization (SLGR), the joint
+  Graph-Soft and Graph-Logit training objective.
+- **Primary results:** the direct outputs of the graph-trained models, reported
+  without Branch-Preserving Fusion (BPF).
+- **Auxiliary analysis:** BPF is a validation-fitted inference-time adjustment
+  evaluated separately in the manuscript appendix. It is not part of the SLGR
+  training objective or the primary reported results.
 
 SLGR adds label-space structure to skin lesion classification through two graph-aware training branches:
 
 - **Graph-Soft**: graph-aware soft supervision.
 - **Graph-Logit**: graph-structured logit consistency.
-- **BPF**: an optional validation-fitted inference-time probability/branch
-  adjustment reported only as a component/fairness analysis, not as part of the
-  primary training contribution.
+- **BPF**: an optional auxiliary inference-time component analysis.
 
 The release is intentionally lightweight. It includes source code, experiment configs, split definitions, and curated result summaries. It does **not** include raw ISIC images, official challenge labels, model checkpoints, training logs, large intermediate outputs, or exploratory extra-dataset experiments.
 
@@ -77,7 +82,9 @@ The matrix runner builds label graphs from validation confusion matrices only.
 With `--skip-final-bpf`, it reproduces the revised manuscript's primary no-BPF
 comparison. To reproduce the optional BPF component analysis, rerun without
 `--skip-final-bpf`; BPF parameters are fitted on validation predictions only and
-then frozen before held-out official-test evaluation.
+then frozen before held-out official-test evaluation. Outputs from that optional
+run should be interpreted as auxiliary BPF analysis rather than primary SLGR
+results.
 
 ## Sensitivity Experiments
 
